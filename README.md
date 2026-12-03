@@ -23,3 +23,40 @@ sur Linux:
 
 <img width="834" height="224" alt="image" src="https://github.com/user-attachments/assets/7f6b4b72-e620-4228-bb57-4f218c3a1ba2" />
 
+
+Q4: Qu'observez-vous ?
+
+Sur le terminal windows on remarque l'adress IP du PC, de la VMnet1 et de la VMnet8 qui est la vm utilisée.
+
+Sur le terminal Linux on remarque
+
+Q5: A quoi sert la commande "ping" ?
+Par quel réseau transitent les paquets de requêtes/réponses des "ping" entre ces
+2 machines ?
+
+Q6: Où se situe ce réseau ?
+
+Q7: Quelle est la différence entre le package « telnetd » et « telnet » ?
+
+Q8: Quel est le port lié à au service / application telnet
+
+Q9: A l’aide de Wireshark, pouvez-vous visualisez le nom de l’utilisateur (login) et le
+mot de passe ? Justifiez votre réponse.
+
+Q10: A l’aide de Wireshark, pouvez-vous visualisez le nom de l’utilisateur (login) et le
+mot de passe ? Justifiez votre réponse.
+
+Q11: Pouvez-vous ouvrir une session telnet avec l'utilisateur root ?
+
+Q12: Pourquoi cela pourrait-il être dangereux ?
+
+Q13: Quels sont l'utilité et les avantages/inconvénients de telnet ?
+
+Q14: Quels sont l’utilité et les avantages/inconvénients de ssh?
+
+Q15: En illustrant votre propos au moyen de captures Wireshark, expliquez pourquoi
+telnet est bloqué par la plupart des firewalls et pourquoi SSH a quasiment
+totalement remplacé telnet aujourd’hui.
+
+
+
