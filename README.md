@@ -28,13 +28,29 @@ Q4: Qu'observez-vous ?
 
 Sur le terminal windows on remarque l'adress IP du PC, de la VMnet1 et de la VMnet8 qui est la vm utilisée.
 
-Sur le terminal Linux on remarque
+Sur le terminal Linux on remarque l'adresse de l'hote (127.0.0.1) et l'adresse de la VMnet8 (192.168.128)
 
 Q5: A quoi sert la commande "ping" ?
 Par quel réseau transitent les paquets de requêtes/réponses des "ping" entre ces
 2 machines ?
+Quel est le protocole associé au la commande « ping » ?
+
+La commande PING sert à tester la connexion réseau entre deux adresse ip (du même réseau ou non).
+
+par le reseau public (internet).
+
+ping est associer avec le protocol ICMP (Internet Control Message protocol)
 
 Q6: Où se situe ce réseau ?
+
+<img width="1405" height="621" alt="image" src="https://github.com/user-attachments/assets/5bc9b5b6-8913-4748-b492-8fe4bbaa476f" />
+
+ce reseau ce situe...
+
+Remarque/Question : A quoi devez-vous prêter attention lorsque vous effectuez une manipulation qui
+nécessite des droits administrateurs sous linux ?
+
+que l'action ne sois pas destructrice
 
 Q7: Quelle est la différence entre le package « telnetd » et « telnet » ?
 
