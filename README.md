@@ -73,8 +73,20 @@ telnetd est le serveur qui écoute les connexions entrantes.
 
 Q8: Quel est le port lié à au service / application telnet
 
+le port 23, c'est le port par defaut du service telnet.
+
 Q9: A l’aide de Wireshark, pouvez-vous visualisez le nom de l’utilisateur (login) et le
 mot de passe ? Justifiez votre réponse.
+
+À l'aide de l'outil suivre -> flux TCP, on peut visualiser l'enssemble de la communication. sur l'image ci-dessous on remarque que la fenètre a recopier l'affichage du terminal de la VM.
+
+<img width="955" height="355" alt="image" src="https://github.com/user-attachments/assets/84839d3b-ee52-4e84-9a89-7717772a3f07" />
+
+Terminal sur windows:
+
+<img width="763" height="320" alt="image" src="https://github.com/user-attachments/assets/e96ce86e-901d-44bd-925e-7c9876a48407" />
+
+
 
 Q10: A l’aide de Wireshark, pouvez-vous visualisez le nom de l’utilisateur (login) et le
 mot de passe ? Justifiez votre réponse.
