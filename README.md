@@ -17,11 +17,19 @@ Windows et sur la machine virtuelle – linux)
 
 sur windows:
 
+La commande est ip config
 <img width="731" height="545" alt="image" src="https://github.com/user-attachments/assets/69c538aa-f81b-4c61-ae56-c6a855054171" />
+
+
+<img width="642" height="248" alt="image" src="https://github.com/user-attachments/assets/181c40a6-5fc2-4c5b-b4d6-9cd1c1b449cd" />
+
 
 sur Linux:
 
+La commande est ip address
 <img width="834" height="224" alt="image" src="https://github.com/user-attachments/assets/7f6b4b72-e620-4228-bb57-4f218c3a1ba2" />
+
+<img width="543" height="213" alt="image" src="https://github.com/user-attachments/assets/1629c8ff-8ef8-403b-8321-50f21f41b8e1" />
 
 
 Q4: Qu'observez-vous ?
