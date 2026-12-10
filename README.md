@@ -91,6 +91,11 @@ Terminal sur windows:
 Q10: A l’aide de Wireshark, pouvez-vous visualisez le nom de l’utilisateur (login) et le
 mot de passe ? Justifiez votre réponse.
 
+Avec openssh la communication est cryptée comme on le vois sur l'image ci-dessous.
+
+<img width="1265" height="946" alt="image" src="https://github.com/user-attachments/assets/67e40032-2e1d-4bed-a8c0-c7bc6a4ddc5d" />
+
+
 Q11: Pouvez-vous ouvrir une session telnet avec l'utilisateur root ?
 
 Q12: Pourquoi cela pourrait-il être dangereux ?
