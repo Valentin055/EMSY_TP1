@@ -40,12 +40,16 @@ Sur le terminal windows on remarque l'adress IP du PC, de la VMnet1 et de la VMn
 
 Sur le terminal Linux on remarque l'adresse de l'hote (127.0.0.1) et l'adresse de la VMnet8 (192.168.128)
 
+Quand on utilise la commande ping depuis windows, on remarque que l'adresse 192.168.220.1 renvoie les paquets envoyer par le pc, le terminal indique que 4 messages ont été envoyé et 4 ont été reçus (0 perdus).
+
+Depuis le terminal de la VM, on remarque que l'adresse 10.228.158.140 renvoie les paquets envoyer par la VM, le terminal indique que 5 paquets ont été envoyé et 5 ont été reçus (0 perdus).
+
 Q5: A quoi sert la commande "ping" ?
 Par quel réseau transitent les paquets de requêtes/réponses des "ping" entre ces
 2 machines ?
 Quel est le protocole associé au la commande « ping » ?
 
-La commande PING sert à tester la connexion réseau entre deux adresse ip (du même réseau ou non).
+La commande ping sert à tester la connexion réseau entre deux adresse ip (du même réseau ou non).
 
 par le reseau public (internet).
 
