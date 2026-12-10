@@ -36,9 +36,9 @@ La commande est ip address
 
 Q4: Qu'observez-vous ?
 
-Sur le terminal windows on remarque l'adress IP du PC, de la VMnet1 et de la VMnet8 qui est la vm utilisée.
+Sur le terminal windows on remarque l'adress IP du PC, de la VMnet1 et de la VMnet8 qui est la vm utilisée, l'adresse ip de la VMnet8 (192.168.220.1) est l'adresse de l'interface virtuelle côté windows.
 
-Sur le terminal Linux on remarque l'adresse de l'hote (127.0.0.1) et l'adresse de la VMnet8 (192.168.128)
+Sur le terminal Linux on remarque l'adresse de loopback (127.0.0.1) permet de communiquer avec un système sans avoir besoin de carte reseau. L'adresse de la VMnet8 (192.168.220.128)
 
 Quand on utilise la commande ping depuis windows, on remarque que l'adresse 192.168.220.1 renvoie les paquets envoyer par le pc, le terminal indique que 4 messages ont été envoyé et 4 ont été reçus (0 perdus).
 
