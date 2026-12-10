@@ -21,9 +21,7 @@ La commande est ip config
 
 <img width="731" height="545" alt="image" src="https://github.com/user-attachments/assets/69c538aa-f81b-4c61-ae56-c6a855054171" />
 
-
-<img width="642" height="248" alt="image" src="https://github.com/user-attachments/assets/181c40a6-5fc2-4c5b-b4d6-9cd1c1b449cd" />
-
+<img width="656" height="242" alt="image" src="https://github.com/user-attachments/assets/74e7d636-e46e-4387-a33f-2b73a678238f" />
 
 sur Linux:
 
@@ -40,7 +38,7 @@ Sur le terminal windows on remarque l'adress IP du PC, de la VMnet1 et de la VMn
 
 Sur le terminal Linux on remarque l'adresse de loopback (127.0.0.1) permet de communiquer avec un système sans avoir besoin de carte reseau. L'adresse de la VMnet8 (192.168.220.128)
 
-Quand on utilise la commande ping depuis windows, on remarque que l'adresse 192.168.220.1 renvoie les paquets envoyer par le pc, le terminal indique que 4 messages ont été envoyé et 4 ont été reçus (0 perdus).
+Quand on utilise la commande ping depuis windows, on remarque que l'adresse 192.168.220.128 renvoie les paquets envoyer par le pc, le terminal indique que 4 messages ont été envoyé et 4 ont été reçus (0 perdus).
 
 Depuis le terminal de la VM, on remarque que l'adresse 10.228.158.140 renvoie les paquets envoyer par la VM, le terminal indique que 5 paquets ont été envoyé et 5 ont été reçus (0 perdus).
 
@@ -57,9 +55,11 @@ ping est associer avec le protocol ICMP (Internet Control Message protocol)
 
 Q6: Où se situe ce réseau ?
 
-<img width="1405" height="621" alt="image" src="https://github.com/user-attachments/assets/5bc9b5b6-8913-4748-b492-8fe4bbaa476f" />
+ce reseau est hébergé sur le PC windows via VMware (VMnet8).
 
-ce reseau ce situe...
+<img width="1045" height="167" alt="image" src="https://github.com/user-attachments/assets/492d099c-9d5a-470f-9a28-6bf09006e8a6" />
+
+On peut remarquer en rose les transactions de la commande ping effectuée depuis le terminal Windows.
 
 Remarque/Question : A quoi devez-vous prêter attention lorsque vous effectuez une manipulation qui
 nécessite des droits administrateurs sous linux ?
