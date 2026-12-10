@@ -68,6 +68,9 @@ que l'action ne sois pas destructrice
 
 Q7: Quelle est la différence entre le package « telnetd » et « telnet » ?
 
+telnet est le nom du programme et du protocol.
+telnetd est le serveur qui écoute les connexions entrantes.
+
 Q8: Quel est le port lié à au service / application telnet
 
 Q9: A l’aide de Wireshark, pouvez-vous visualisez le nom de l’utilisateur (login) et le
